@@ -1,0 +1,16 @@
+{
+  "name": "sigil-suite",
+  "owner": {
+    "name": "Sigil Suite",
+    "url": "https://www.sigil-suite.com"
+  },
+  "description": "Claude Code plugins from Sigil Suite.",
+  "plugins": [
+    {
+      "name": "sigil-factory",
+      "source": "./plugins/sigil-factory",
+      "description": "Claude skills for Sigil Factory: write and check the Azure DevOps work items the factory builds from, and explain its tags, approvals and stopped stages.",
+      "category": "development"
+    }
+  ]
+}
