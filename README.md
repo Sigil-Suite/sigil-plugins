@@ -2,9 +2,12 @@
 
 A Claude Code marketplace, `sigil-suite`. It lists one plugin:
 
-- **sigil-factory** 1.1.1: Claude skills for Sigil Factory: write and check the Azure DevOps work items the factory builds from, and explain its tags, approvals and stopped stages.
+- **sigil-factory** 1.1.2: Claude skills for Sigil Factory: write and check the Azure DevOps work items the factory builds from, and explain its tags, approvals and stopped stages.
 
 ## Installing
+
+The marketplace is this repository, [github.com/Sigil-Suite/sigil-plugins](https://github.com/Sigil-Suite/sigil-plugins).
+Claude Code finds it on GitHub by its owner and name, `Sigil-Suite/sigil-plugins`:
 
 ```sh
 claude plugin marketplace add Sigil-Suite/sigil-plugins
