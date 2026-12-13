@@ -2,7 +2,7 @@
 
 A Claude Code marketplace, `sigil-suite`. It lists one plugin:
 
-- **sigil-factory** 1.2.0: Claude skills for Sigil Factory: write and check the Azure DevOps work items the factory builds from, and explain its tags, approvals and stopped stages.
+- **sigil-factory** 1.3.0: Claude skills for Sigil Factory: write and check the Azure DevOps work items the factory builds from, and explain its tags, approvals and stopped stages; set up an installed factory step by step; and run its admin command, on the factory computer or over SSH.
 
 ## Installing
 
